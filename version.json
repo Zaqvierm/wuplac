@@ -1,6 +1,6 @@
 {
-  "studio_version": "v19.0.0",
+  "studio_version": "v19.2.2",
   "userscript_version": "1.8.12-charge-pass / 1.7.11-mobile-charge-pass",
   "package_url": "https://github.com/Zaqvierm/wuplac/releases/latest/download/ZPlace-Studio-update.zip",
-  "notes": "ZPlace Studio v19.0.0: browser Studio, Edge capture, fixed native 3x3 extraction, pixel and map caches, independent console. Existing data and browser preferences preserved. See release notes for known Sync limitations."
+  "notes": "ZPlace Studio v19.2.2: library favorites, sorting and file search, conflict detection for settings, bounded thumbnail cache, mask-aware previews, and direct .wplace import. EXE only."
 }
